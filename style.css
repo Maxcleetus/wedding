@@ -17,7 +17,7 @@
 
   --serif: "Cormorant Garamond", Georgia, serif;
   --caps: "Cinzel", "Cormorant Garamond", serif;
-  --script: "Great Vibes", cursive;
+  --script: "Parisienne", cursive;
   --arabic: "Amiri", serif;
 
   --ease-out: cubic-bezier(.22, 1, .36, 1);
@@ -144,7 +144,7 @@ body.locked { overflow: hidden; height: 100vh; height: 100dvh; }
 }
 .letter-bismi { font-family: var(--arabic); color: var(--gold); margin: 0; font-size: clamp(15px, 4vw, 20px); }
 .letter-title { font-family: var(--caps); letter-spacing: .25em; text-transform: uppercase; font-size: clamp(8px, 2.2vw, 10px); color: var(--ink-soft); margin: 4px 0 0; }
-.letter-names { font-family: var(--script); font-size: clamp(24px, 6.6vw, 34px); margin: 2px 0 0; line-height: 1.15; }
+.letter-names { font-family: var(--script); font-size: clamp(20px, 5.4vw, 30px); margin: 2px 0 0; line-height: 1.15; }
 .letter-names em { font-style: normal; color: var(--gold); }
 .letter-date { font-family: var(--caps); letter-spacing: .3em; font-size: clamp(10px, 2.6vw, 12px); color: var(--gold); margin: 0; }
 
@@ -241,7 +241,7 @@ body.locked { overflow: hidden; height: 100vh; height: 100dvh; }
 .bismillah { font-family: var(--arabic); font-size: clamp(26px, 7vw, 40px); color: var(--gold); margin: 0 0 6px; line-height: 1.6; }
 .bismillah-en { font-size: clamp(15px, 3.8vw, 18px); color: var(--ink-soft); margin: 0 0 clamp(28px, 6vh, 48px); letter-spacing: .02em; }
 .couple { margin: 0; font-weight: 400; display: flex; flex-direction: column; align-items: center; }
-.couple .script { font-family: var(--script); font-size: clamp(58px, 16vw, 110px); line-height: 1.05; color: var(--ink); }
+.couple .script { font-family: var(--script); font-size: clamp(46px, 13.5vw, 96px); line-height: 1.05; color: var(--ink); }
 .couple .amp { font-family: var(--script); font-size: clamp(38px, 9vw, 60px); color: var(--gold); line-height: 1; margin: 2px 0; }
 .hero-sub { font-family: var(--caps); letter-spacing: .38em; text-transform: uppercase; font-size: clamp(11px, 2.8vw, 14px); color: var(--ink-soft); margin: 22px 0 0; }
 .hero-date { font-family: var(--caps); letter-spacing: .22em; font-size: clamp(13px, 3.4vw, 17px); color: var(--gold); margin: 0; }
